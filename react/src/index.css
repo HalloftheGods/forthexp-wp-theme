@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+/* Self-hosted fonts loaded from theme assets/css/local-fonts.css */
 @import "tailwindcss";
 /* The PHP templates (header.php, footer.php, page-games.php) use utility classes too. */
 @source "../../*.php";
